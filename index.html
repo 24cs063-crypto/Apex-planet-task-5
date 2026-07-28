@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Inventory Management Dashboard</title>
+
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+<div class="sidebar">
+
+    <div class="logo">
+        <i class="fa-solid fa-boxes-stacked"></i>
+        <span>Inventory Pro</span>
+    </div>
+
+    <ul>
+
+        <li class="active">
+            <i class="fa-solid fa-chart-line"></i>
+            Dashboard
+        </li>
+
+        <li>
+            <i class="fa-solid fa-box"></i>
+            Products
+        </li>
+
+        <li>
+            <i class="fa-solid fa-cart-shopping"></i>
+            Orders
+        </li>
+
+        <li>
+            <i class="fa-solid fa-users"></i>
+            Suppliers
+        </li>
+
+        <li>
+            <i class="fa-solid fa-chart-pie"></i>
+            Reports
+        </li>
+
+        <li>
+            <i class="fa-solid fa-gear"></i>
+            Settings
+        </li>
+
+    </ul>
+
+</div>
+
+<div class="main">
+
+    <header>
+
+        <div class="search">
+
+            <i class="fa-solid fa-search"></i>
+
+            <input type="text" placeholder="Search Products...">
+
+        </div>
+
+        <div class="right">
+
+            <i class="fa-regular fa-bell"></i>
+
+            <img src="https://i.pravatar.cc/100" class="profile">
+
+        </div>
+
+    </header>
+
+    <h1>Dashboard</h1>
+
+    <div class="cards">
+
+        <div class="card">
+
+            <div>
+
+                <h3>Total Products</h3>
+
+                <h2>235</h2>
+
+            </div>
+
+            <i class="fa-solid fa-box"></i>
+
+        </div>
+
+        <div class="card">
+
+            <div>
+
+                <h3>Total Orders</h3>
+
+                <h2>96</h2>
+
+            </div>
+
+            <i class="fa-solid fa-cart-shopping"></i>
+
+        </div>
+
+        <div class="card">
+
+            <div>
+
+                <h3>Revenue</h3>
+
+                <h2>$18,540</h2>
+
+            </div>
+
+            <i class="fa-solid fa-dollar-sign"></i>
+
+        </div>
+
+        <div class="card">
+
+            <div>
+
+                <h3>Low Stock</h3>
+
+                <h2>12</h2>
+
+            </div>
+
+            <i class="fa-solid fa-triangle-exclamation"></i>
+
+        </div>
+
+    </div>
+
+    <div class="content">
+
+        <div class="chart">
+
+            <h2>Sales Analytics</h2>
+
+            <canvas id="salesChart"></canvas>
+
+        </div>
+
+        <div class="table-box">
+
+            <h2>Recent Products</h2>
+
+            <table>
+
+                <thead>
+
+                    <tr>
+
+                        <th>Product</th>
+
+                        <th>Category</th>
+
+                        <th>Stock</th>
+
+                        <th>Status</th>
+
+                    </tr>
+
+                </thead>
+
+                <tbody>
+
+                    <tr>
+
+                        <td>Laptop</td>
+
+                        <td>Electronics</td>
+
+                        <td>24</td>
+
+                        <td><span class="green">Available</span></td>
+
+                    </tr>
+
+                    <tr>
+
+                        <td>Keyboard</td>
+
+                        <td>Accessories</td>
+
+                        <td>6</td>
+
+                        <td><span class="orange">Low</span></td>
+
+                    </tr>
+
+                    <tr>
+
+                        <td>Mouse</td>
+
+                        <td>Accessories</td>
+
+                        <td>0</td>
+
+                        <td><span class="red">Out</span></td>
+
+                    </tr>
+
+                </tbody>
+
+            </table>
+
+        </div>
+
+    </div>
+
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+<script src="js/app.js"></script>
+
+</body>
+</html>
